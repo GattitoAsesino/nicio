@@ -1,0 +1,15 @@
+# Python
+back/venv/
+back/__pycache__/
+back/**/__pycache__/
+back/*.pyc
+back/tutormatch.db
+
+# Next.js
+tutormatch/.next/
+tutormatch/node_modules/
+tutormatch/.env*.local
+
+# General
+.DS_Store
+*.log
